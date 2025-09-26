@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>College of Computing Education</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="css/index.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+    <script src="js/index.js"></script>
+</head>
+<body>
+    <header>
+  <div class="container nav-container">
+    <div class="logo">
+      <div class="logo-icon">
+        <img src="img/ccelogo.png" alt="UM CCE Logo" class="logo-image">
+      </div>
+      <div class="logo-text">COLLEGE OF COMPUTING EDUCATION</div>
+    </div>
+    <button class="mobile-menu-btn">
+      <i class="fas fa-bars"></i>
+    </button>
+    <nav>
+      <ul id="nav-links">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#programs">Programs</a></li>
+        <li><a href="#events">Events</a></li>
+        <li><a href="#career">Internships</a></li>
+        <li id="auth-links">
+            <a href="#" id="login-link">Login</a>
+            <a href="#" id="register-link">Register</a>
+        </li>
+        <li id="account-menu" class="hidden">
+          <div class="account-dropdown">
+            <button id="account-btn">
+              <i class="fas fa-user-circle"></i>
+              <span id="account-name"></span>
+              <i class="fas fa-caret-down"></i>
+            </button>
+            <div class="dropdown-content">
+              <a href="#"><i class="fas fa-user"></i> Profile</a>
+              <a href="#"><i class="fas fa-cog"></i> Settings</a>
+              <a href="#" id="logout-btn"><i class="fas fa-sign-out-alt"></i> Sign Out</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+
+    <section id="hero" class="hero">
+        <div class="container">
+            <h1 class="slide-down">Shape the Future with Computing</h1>
+            <p class="slide-down">The UM College of Computing Education prepares students for careers in technology through innovative
+                programs, cutting-edge research, and industry partnerships.</p>
+            <a href="#" id="register-links" class="cta-button slide-down">Start Your Journey</a>
+        </div>
+    </section>
+
+   <section id="programs" class="programs">
+    <div class="container">
+        <h2 class="section-title slide-down">Our Programs</h2>
+        <div class="programs-grid slide-down">
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-laptop-code"></i>
+                </div>
+                <div class="program-content">
+                    <h3 >Information Technology</h3>
+                    <p>Master algorithms, data structures, and software engineering principles to build innovative solutions.</p>
+                </div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-database"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Computer Science</h3>
+                    <p>Learn to extract insights from complex data sets and drive data-informed decision making.</p>
+                </div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-shield-alt"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Information Systems</h3>
+                    <p>Develop skills to protect digital assets and secure information systems from threats.</p>
+                </div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-paint-brush"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Entertainment & Multimedia Computing – Digital Animation</h3>
+                    <p>Create visually stunning digital animations for games, films, and media projects.</p>
+                </div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-gamepad"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Entertainment & Multimedia Computing – Game Development</h3>
+                    <p>Design and develop interactive games using cutting-edge technology and creative storytelling.</p>
+                </div>
+            </div>
+            <div class="program-card">
+                <div class="program-icon">
+                    <i class="fas fa-camera-retro"></i>
+                </div>
+                <div class="program-content">
+                    <h3>Multimedia Arts</h3>
+                    <p>Explore creative media production including graphics, video, and interactive content.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<section id="events" class="upcoming-events">
+    <div class="container">
+        <h2 class="section-title slide-down">Upcoming Events</h2>
+        <div class="events-grid slide-down">
+            <div class="event-card">
+                <img src="img/hackathon1.jpg" alt="UM Hackathon 2025" class="event-image">
+                <h3>UM Hackathon 2025</h3>
+                <div class="event-details">Location: Online | Date: Oct 15-17, 2025</div>
+                <p>Join teams across UM to solve real-world challenges using software development and innovation.</p>
+                <a href="#" class="register-btn">Register Now</a>
+            </div>
+
+            <div class="event-card">
+                <img src="img/hackathon2.jpeg" alt="AI & ML Challenge" class="event-image">
+                <h3>AI & ML Challenge</h3>
+                <div class="event-details">Location: CCE Lab | Date: Nov 5, 2025</div>
+                <p>Showcase your AI and Machine Learning skills in an interactive coding challenge with amazing prizes.</p>
+                <a href="#" class="register-btn">Register Now</a>
+            </div>
+
+            <div class="event-card">
+                <img src="img/hackathon3.jpg" alt="Cybersecurity Sprint" class="event-image">
+                <h3>Cybersecurity Sprint</h3>
+                <div class="event-details">Location: Online | Date: Nov 20, 2025</div>
+                <p>Participate in solving cybersecurity puzzles and learn from industry experts in a competitive sprint.</p>
+                <a href="#" class="register-btn">Register Now</a>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+    <section id="career" class="career-opportunities">
+        <div class="container">
+            <h2 class="section-title slide-down">Career Opportunities & Internships</h2>
+            <div class="career-grid slide-down">
+                <div class="career-card">
+                    <h3>Software Engineering Intern</h3>
+                    <div class="career-company">Tech Solutions Inc.</div>
+                    <div class="career-details">Location: Remote | Duration: 3 months | Deadline: Oct 10, 2025</div>
+                    <p>Work on real-world projects with mentorship from experienced developers. Gain hands-on experience in software development.</p>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+                <div class="career-card">
+                    <h3>Data Analyst Intern</h3>
+                    <div class="career-company">Data Insights Corp.</div>
+                    <div class="career-details">Location: Manila | Duration: 6 months | Deadline: Oct 20, 2025</div>
+                    <p>Analyze datasets, generate reports, and assist in decision-making processes using Python and SQL.</p>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+                <div class="career-card">
+                    <h3>Cybersecurity Trainee</h3>
+                    <div class="career-company">SecureTech Ltd.</div>
+                    <div class="career-details">Location: Cebu | Duration: 4 months | Deadline: Nov 1, 2025</div>
+                    <p>Learn to identify vulnerabilities, monitor networks, and assist in securing critical systems.</p>
+                    <a href="#" class="apply-btn">Apply Now</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="news" class="news">
+        <div class="container">
+            <h2 class="section-title slide-down">Latest News & Events</h2>
+            <div class="news-grid slide-down">
+                <div class="news-card">
+                    <div class="news-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1553877522-43269d4ea984?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="news-content">
+                        <h3>Annual Tech Symposium 2023</h3>
+                        <div class="news-date">October 15, 2023</div>
+                        <p>Join us for our flagship event featuring industry leaders and cutting-edge research
+                            presentations.</p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1521737711867-e3b97375f902?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="news-content">
+                        <h3>New AI Research Lab Opening</h3>
+                        <div class="news-date">September 28, 2023</div>
+                        <p>State-of-the-art facility to advance artificial intelligence and machine learning research.
+                        </p>
+                    </div>
+                </div>
+                <div class="news-card">
+                    <div class="news-image"
+                        style="background-image: url('https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');">
+                    </div>
+                    <div class="news-content">
+                        <h3>Student Hackathon Winners</h3>
+                        <div class="news-date">September 12, 2023</div>
+                        <p>Congratulations to our students who developed an innovative solution for sustainable farming.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div id="login-modal" class="modal login-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close-btn" onclick="closeModal('login-modal')">&times;</span>
+                <div class="modal-icon"><i class="fas fa-sign-in-alt"></i></div>
+                <h2>Sign In</h2>
+                <p class="modal-subtitle">Enter your credentials to access your account</p>
+            </div>
+            <div class="modal-body">
+                <form id="modal-login-form">
+                    <div class="form-group">
+                        <label>Username</label>
+                        <div class="input-wrapper">
+                            <input type="text" id="login-username" placeholder="Enter your username" required>
+                            <i class="fas fa-user"></i>
+                        </div>
+                        <div class="error-message">Please enter a valid username</div>
+                    </div>
+                   <div class="form-group">
+                    <label>Password</label>
+                    <div class="input-wrapper">
+                        <input type="password" id="login-password" placeholder="Enter your password" required>
+                        <i class="fas fa-lock toggle-password" data-target="login-password"></i>
+                    </div>
+                    <div class="error-message">Password is required</div>
+                </div>
+
+                    <button type="submit" class="form-button">Sign In</button>
+                </form>
+                <div class="social-login">
+                    <div class="divider"><span>Or sign up with</span></div>
+                    <button class="social-btn google-btn"><i class="fab fa-google"></i> Continue with Google</button>
+                </div>
+            </div>
+            <div class="modal-footer" style="text-align: center;">
+                <p>Don't have an account? 
+                <a href="#" onclick="switchModal('login-modal','register-modal')">Sign up here</a>
+                </p>
+            </div>
+        </div>
+    </div>
+
+    <div id="register-modal" class="modal register-modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <span class="close-btn" onclick="closeModal('register-modal')">&times;</span>
+                <div class="modal-icon"><i class="fas fa-user-plus"></i></div>
+                <h2>Create Account</h2>
+                <p class="modal-subtitle">Join us today and get started</p>
+            </div>
+            <div class="modal-body">
+                <form id="modal-register-form">
+    <div class="form-group">
+        <label>Full Name</label>
+        <div class="input-wrapper">
+            <input type="text" id="reg-name" placeholder="Enter your full name" required>
+            <i class="fas fa-user"></i>
+        </div>
+        <div class="error-message">Full name is required</div>
+    </div>
+
+    <div class="form-group">
+        <label>Email</label>
+        <div class="input-wrapper">
+            <input type="email" id="reg-email" placeholder="Enter your email" required>
+            <i class="fas fa-envelope"></i>
+        </div>
+        <div class="error-message">Please enter a valid email</div>
+    </div>
+
+    <div class="form-group">
+        <label>Username</label>
+        <div class="input-wrapper">
+            <input type="text" id="reg-username" placeholder="Choose a username" required>
+            <i class="fas fa-user-circle"></i>
+        </div>
+        <div class="error-message">Username must be at least 3 characters</div>
+    </div>
+
+    <div class="form-group">
+        <label>Password</label>
+        <div class="input-wrapper">
+            <input type="password" id="reg-password" placeholder="Create a strong password" required>
+            <i class="fas fa-lock toggle-password" data-target="reg-password"></i>
+        </div>
+        <div class="password-strength">
+            <div class="strength-bar"></div>
+        </div>
+        <div class="error-message">Password must be at least 8 characters</div>
+    </div>
+
+    <div class="form-group">
+        <label>Confirm Password</label>
+        <div class="input-wrapper">
+            <input type="password" id="reg-confirm-password" placeholder="Re-enter your password" required>
+            <i class="fas fa-lock toggle-password" data-target="reg-confirm-password"></i>
+        </div>
+        <div class="error-message">Passwords do not match</div>
+    </div>
+        <button type="submit" class="form-button">Create Account</button>
+    </form>
+
+    <div class="social-login">
+        <div class="divider"><span>Or sign up with</span></div>
+        <button class="social-btn google-btn"><i class="fab fa-google"></i> Sign up with Google</button>
+    </div>
+
+            </div>
+            <div class="modal-footer" style="text-align: center;">
+                <p>Already have an account? <a href="#" onclick="switchModal('register-modal','login-modal')">Sign in here</a></p>
+            </div>
+        </div>
+    </div>
+
+<div id="toast-container"></div>
+
+
+<div id="success-modal" class="success-modal">
+  <div class="success-modal-content">
+    <i class="fas fa-check-circle"></i>
+    <p id="success-message"></p>
+  </div>
+</div>
+
+
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>UM College of Computing Education</h3>
+                    <p>Preparing the next generation of technology leaders through innovative education and research.
+                    </p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Quick Links</h3>
+                    <ul>
+                        <li><a href="#hero">Home</a></li>
+                        <li><a href="#programs" >Programs</a></li>
+                        <li><a href="#events" >Events</a></li>
+                        <li><a href="#career">Internships</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Contact Us</h3>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> 123 University Ave, City, State 12345</li>
+                        <li><i class="fas fa-phone"></i> (123) 456-7890</li>
+                        <li><i class="fas fa-envelope"></i> info@umcce.edu</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 UM College of Computing Education. All rights reserved.
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
